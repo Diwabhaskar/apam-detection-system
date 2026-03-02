@@ -1,1 +1,1 @@
-# Sapam-detection-system
+# Spam-detection-system
